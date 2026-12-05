@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T08:56:05-05:00",
+ "generated": "2026-12-05T09:12:07-05:00",
  "checks": [
   {
    "check_id": "nexus:194216",
@@ -470,21 +470,21 @@
   "nexus:194333": 100.0,
   "nexus:194220": 100.0,
   "release:synthalorian/AlbionOnline-Translator": null,
-  "release:blackshield-codex": 88.27098078867543,
-  "release:blackshield-company": 88.06875631951466,
-  "release:champions-reforge": 89.0909090909091,
-  "release:contract-hunter": 88.16986855409505,
-  "release:bounties-of-oblivion": 88.08080808080808,
-  "release:ember-smithing": 88.0928355196771,
-  "release:oathbreakers-price": 88.4732052578362,
-  "release:roadwarden": 88.18181818181819,
-  "release:sellsword-roster": 88.27098078867543,
-  "release:steel-oath": 88.06875631951466,
-  "release:barrow-iron-pact": 89.28210313447927,
-  "release:the-gray-mane-debt": 88.4732052578362,
-  "release:the-ledger-of-ash": 88.4732052578362,
-  "release:the-turncoat-contract": 88.4732052578362,
-  "release:war-banners": 87.96764408493428,
+  "release:blackshield-codex": 88.24721377912867,
+  "release:blackshield-company": 88.04457953394123,
+  "release:champions-reforge": 89.06882591093117,
+  "release:contract-hunter": 88.14589665653494,
+  "release:bounties-of-oblivion": 88.05668016194332,
+  "release:ember-smithing": 88.06875631951466,
+  "release:oathbreakers-price": 88.44984802431611,
+  "release:roadwarden": 88.1578947368421,
+  "release:sellsword-roster": 88.24721377912867,
+  "release:steel-oath": 88.04457953394123,
+  "release:barrow-iron-pact": 89.26038500506586,
+  "release:the-gray-mane-debt": 88.44984802431611,
+  "release:the-ledger-of-ash": 88.44984802431611,
+  "release:the-turncoat-contract": 88.44984802431611,
+  "release:war-banners": 87.94326241134752,
   "release:agentbench": 100.0,
   "release:company-quartermaster": null,
   "release:ghostbin": null,
@@ -503,6 +503,6 @@
   "release:wireclaw": 100.0,
   "blackshield-site": 100.0,
   "webhook-relay": 100.0,
-  "site": 99.89888776541962
+  "site": 99.89868287740629
  }
 }
