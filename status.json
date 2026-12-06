@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:13:35-05:00",
+ "generated": "2026-12-06T06:38:38-05:00",
  "checks": [
   {
    "check_id": "nexus:194216",
@@ -470,21 +470,21 @@
   "nexus:194333": 100.0,
   "nexus:194220": 100.0,
   "release:synthalorian/AlbionOnline-Translator": null,
-  "release:blackshield-codex": 87.77660695468916,
-  "release:blackshield-company": 87.5658587987355,
-  "release:champions-reforge": 88.52631578947368,
-  "release:contract-hunter": 87.67123287671232,
-  "release:bounties-of-oblivion": 87.47368421052632,
-  "release:ember-smithing": 87.59200841219769,
-  "release:oathbreakers-price": 87.88198103266596,
-  "release:roadwarden": 87.60504201680672,
-  "release:sellsword-roster": 87.77660695468916,
-  "release:steel-oath": 87.5658587987355,
-  "release:barrow-iron-pact": 88.83034773445732,
-  "release:the-gray-mane-debt": 87.98735511064278,
-  "release:the-ledger-of-ash": 87.88198103266596,
-  "release:the-turncoat-contract": 87.98735511064278,
-  "release:war-banners": 87.46048472075869,
+  "release:blackshield-codex": 87.7507919746568,
+  "release:blackshield-company": 87.53959873284055,
+  "release:champions-reforge": 88.50210970464136,
+  "release:contract-hunter": 87.64519535374869,
+  "release:bounties-of-oblivion": 87.44725738396625,
+  "release:ember-smithing": 87.5658587987355,
+  "release:oathbreakers-price": 87.85638859556494,
+  "release:roadwarden": 87.57894736842105,
+  "release:sellsword-roster": 87.7507919746568,
+  "release:steel-oath": 87.53959873284055,
+  "release:barrow-iron-pact": 88.80675818373813,
+  "release:the-gray-mane-debt": 87.96198521647307,
+  "release:the-ledger-of-ash": 87.85638859556494,
+  "release:the-turncoat-contract": 87.96198521647307,
+  "release:war-banners": 87.43400211193241,
   "release:agentbench": 100.0,
   "release:company-quartermaster": null,
   "release:ghostbin": null,
@@ -503,6 +503,6 @@
   "release:wireclaw": 100.0,
   "blackshield-site": 100.0,
   "webhook-relay": 100.0,
-  "site": 99.89462592202318
+  "site": 99.89440337909187
  }
 }
